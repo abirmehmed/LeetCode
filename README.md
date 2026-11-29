@@ -105,4 +105,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3934-smallest-unique-subarray](https://github.com/abirmehmed/LeetCode/tree/main/3934-smallest-unique-subarray/) | Hard |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/abirmehmed/LeetCode/tree/main/2076-process-restricted-friend-requests/) | Hard |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/abirmehmed/LeetCode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 <!---LeetCode Topics End-->
