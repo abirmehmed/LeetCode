@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/abirmehmed/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/abirmehmed/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/abirmehmed/LeetCode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/abirmehmed/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -19,6 +20,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/abirmehmed/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/abirmehmed/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/abirmehmed/LeetCode/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/abirmehmed/LeetCode/tree/main/3934-smallest-unique-subarray/) | Hard |
@@ -30,6 +32,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/abirmehmed/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/abirmehmed/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/abirmehmed/LeetCode/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/abirmehmed/LeetCode/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
@@ -42,6 +45,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0110-balanced-binary-tree](https://github.com/abirmehmed/LeetCode/tree/main/0110-balanced-binary-tree/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/abirmehmed/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -82,6 +86,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/abirmehmed/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/abirmehmed/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/abirmehmed/LeetCode/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 ## Enumeration
@@ -113,6 +118,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/abirmehmed/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2076-process-restricted-friend-requests](https://github.com/abirmehmed/LeetCode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 ## Graph Theory
 | Problem Name | Difficulty |
@@ -142,4 +148,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/abirmehmed/LeetCode/tree/main/1201-ugly-number-iii/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/abirmehmed/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 <!---LeetCode Topics End-->
