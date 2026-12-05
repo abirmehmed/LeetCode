@@ -80,6 +80,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/abirmehmed/LeetCode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/abirmehmed/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3360-stone-removal-game](https://github.com/abirmehmed/LeetCode/tree/main/3360-stone-removal-game/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/abirmehmed/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -90,6 +91,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1202-smallest-string-with-swaps](https://github.com/abirmehmed/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/abirmehmed/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/abirmehmed/LeetCode/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/abirmehmed/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/abirmehmed/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -168,4 +170,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/abirmehmed/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/abirmehmed/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 <!---LeetCode Topics End-->
