@@ -105,6 +105,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/abirmehmed/LeetCode/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/abirmehmed/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/abirmehmed/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/abirmehmed/LeetCode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -183,6 +184,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/abirmehmed/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/abirmehmed/LeetCode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
