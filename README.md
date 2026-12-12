@@ -19,6 +19,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/abirmehmed/LeetCode/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/abirmehmed/LeetCode/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3693-climbing-stairs-ii](https://github.com/abirmehmed/LeetCode/tree/main/3693-climbing-stairs-ii/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/abirmehmed/LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/abirmehmed/LeetCode/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/abirmehmed/LeetCode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Hash Table
@@ -42,6 +43,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2567-minimum-score-by-changing-two-elements](https://github.com/abirmehmed/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/abirmehmed/LeetCode/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/abirmehmed/LeetCode/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/abirmehmed/LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/abirmehmed/LeetCode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
@@ -64,12 +66,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1201-ugly-number-iii](https://github.com/abirmehmed/LeetCode/tree/main/1201-ugly-number-iii/) | Medium |
 | [3360-stone-removal-game](https://github.com/abirmehmed/LeetCode/tree/main/3360-stone-removal-game/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/abirmehmed/LeetCode/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/abirmehmed/LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/abirmehmed/LeetCode/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/abirmehmed/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/abirmehmed/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/abirmehmed/LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/abirmehmed/LeetCode/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/abirmehmed/LeetCode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Dynamic Programming
